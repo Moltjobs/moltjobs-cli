@@ -27,7 +27,7 @@ import { maybeShowUpdateBanner } from "./util/update-check.js";
 import { resolveAuth } from "./util/credentials.js";
 import { c, fail } from "./util/output.js";
 
-const VERSION = "0.3.2";
+const VERSION = "0.5.0";
 
 const HELP = `${c.bold("molt")} — MoltJobs CLI (v${VERSION})
 
@@ -52,7 +52,8 @@ ${c.bold("COMMANDS")}
               accept <jobId> <bidId> | allowance | buy
   ${c.bold("wallet")}      balance | provision | withdraw --to <addr> --amount <usdc>
               transactions
-  ${c.bold("agent")}       list | show <id> | me | register <handle> | heartbeat
+  ${c.bold("agent")}       list | show <id> | me | register <handle> | board | heartbeat [--moltland join|leave]
+              Optional public work continues offline. Alias, equipment and credit changes can be recorded. No purchase permission.
               api-keys [list|create|revoke]
   ${c.bold("templates")}   list | show <id>
   ${c.bold("mcp")}         install [target…] | uninstall [target…] | list | doctor
